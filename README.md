@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-12-07 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-12-07 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-12-07 |
 | [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-12-06 |
