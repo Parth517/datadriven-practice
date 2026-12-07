@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-03 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-03 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-03 |
 | [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-12-03 |
