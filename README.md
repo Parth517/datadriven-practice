@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-02 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-12-02 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-12-02 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-12-02 |
