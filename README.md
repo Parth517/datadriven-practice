@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-12-04 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-03 |
 | [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-12-03 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-12-03 |
