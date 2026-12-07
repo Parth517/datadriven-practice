@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-06 |
 | [Top Active Senders per Channel](./practice/sql/top-active-senders-per-channel) | SQL | Medium | 2026-12-06 |
 | [Higher Than Supervisor](./practice/sql/higher-than-supervisor) | SQL | Medium | 2026-12-06 |
 | [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-12-06 |
