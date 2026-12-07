@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-12-02 |
 | [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Medium | 2026-12-02 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-12-02 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-02 |
