@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-12-06 |
 | [Revoked Tokens by Scope](./practice/sql/revoked-tokens-by-scope) | SQL | Medium | 2026-12-06 |
 | [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-12-06 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-12-06 |
