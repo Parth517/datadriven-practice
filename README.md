@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-12-06 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-06 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-06 |
 | [User Spend Audit](./practice/sql/user-spend-audit) | SQL | Medium | 2026-12-06 |
