@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-12-06 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-06 |
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-12-06 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-06 |
