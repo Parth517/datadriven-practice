@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-12-03 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-12-03 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-03 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-03 |
