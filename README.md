@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Weekly Build Status Report](./practice/sql/weekly-build-status-report) | SQL | Hard | 2026-12-01 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-12-01 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-01 |
