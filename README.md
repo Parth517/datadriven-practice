@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-01 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-01 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-12-01 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-01 |
