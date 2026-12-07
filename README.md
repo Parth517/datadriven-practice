@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-07 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-12-07 |
