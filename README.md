@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-12-04 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-12-04 |
 | [Highest Daily Spend](./practice/sql/highest-daily-spend) | SQL | Hard | 2026-12-04 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-12-04 |
