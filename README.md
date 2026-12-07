@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-12-06 |
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-12-06 |
 | [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-12-06 |
 | [Revoked Tokens by Scope](./practice/sql/revoked-tokens-by-scope) | SQL | Medium | 2026-12-06 |
