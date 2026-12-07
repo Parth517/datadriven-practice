@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-30 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-30 |
 
