@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-12-07 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-07 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-07 |
