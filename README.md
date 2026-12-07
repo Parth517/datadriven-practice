@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-12-06 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-12-06 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-12-06 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-06 |
