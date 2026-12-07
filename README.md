@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-01 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-12-01 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-30 |
