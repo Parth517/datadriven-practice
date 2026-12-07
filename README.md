@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-01 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-12-01 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-01 |
+| [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-01 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-12-01 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-30 |
