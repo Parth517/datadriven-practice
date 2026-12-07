@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-30 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-11-30 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-30 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-11-30 |
