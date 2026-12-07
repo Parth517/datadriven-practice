@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Hard | 2026-12-01 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-01 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-01 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-01 |
