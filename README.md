@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [April and May Active Users](./practice/sql/april-and-may-active-users) | SQL | Medium | 2026-12-03 |
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Medium | 2026-12-03 |
 | [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-12-03 |
 | [High Engagement Pages](./practice/sql/high-engagement-pages) | SQL | Medium | 2026-12-03 |
