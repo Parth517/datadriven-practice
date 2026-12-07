@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-30 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-11-30 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-11-30 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-11-30 |
