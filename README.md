@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-12-05 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-12-04 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-12-04 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-12-04 |
