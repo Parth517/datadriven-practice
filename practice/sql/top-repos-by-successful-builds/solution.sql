@@ -1,6 +1,4 @@
-select repo_name,
-Count(*) as success_builds
-from ci_builds
-where status='success'
+select repo_name,count(*) as success_count from ci_builds
+where trim(lower(status))='success'
 group by repo_name
-order by success_builds desc
+order by success_count desc
