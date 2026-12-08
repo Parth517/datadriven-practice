@@ -8,5 +8,4 @@ group by username
 
 select * from pre_agg
 where total_spend > (Select MAX(total_amount) from transactions)
-group by username
 order by total_spend desc
