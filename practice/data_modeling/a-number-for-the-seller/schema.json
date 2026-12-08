@@ -1,0 +1,184 @@
+{
+  "tables": [
+    {
+      "name": "sellers",
+      "columns": [
+        {
+          "name": "seller_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "seller_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "date_of_joining",
+          "type": "DATE"
+        },
+        {
+          "name": "seller_rating",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "listing",
+      "columns": [
+        {
+          "name": "listing_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "listing_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "listed_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "status_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "seller_id",
+          "type": "UUID",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "listing_status",
+      "columns": [
+        {
+          "name": "status_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "status_name",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "sales_line",
+      "columns": [
+        {
+          "name": "sale_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "listing_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "transaction_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "total_amount",
+          "type": "BIGINT"
+        },
+        {
+          "name": "product_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "units_sold",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "columns": [
+        {
+          "name": "product_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "seller_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "listing_id",
+          "key": "fk"
+        },
+        {
+          "name": "product_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "stock",
+          "type": "INT"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "listing",
+        "column": "status_id"
+      },
+      "to": {
+        "table": "listing_status",
+        "column": "status_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "products",
+        "column": "seller_id"
+      },
+      "to": {
+        "table": "sellers",
+        "column": "seller_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "products",
+        "column": "listing_id"
+      },
+      "to": {
+        "table": "listing",
+        "column": "listing_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sales_line",
+        "column": "product_id"
+      },
+      "to": {
+        "table": "products",
+        "column": "product_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "listing",
+        "column": "seller_id"
+      },
+      "to": {
+        "table": "sellers",
+        "column": "seller_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}

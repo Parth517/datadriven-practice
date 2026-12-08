@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Number for the Seller](./practice/data_modeling/a-number-for-the-seller) | Data Modeling | Medium | 2026-12-08 |
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-12-08 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-08 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-12-08 |
