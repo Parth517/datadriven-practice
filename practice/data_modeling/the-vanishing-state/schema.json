@@ -1,0 +1,129 @@
+{
+  "tables": [
+    {
+      "name": "Support_tickets",
+      "columns": [
+        {
+          "name": "ticket_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "assigned_to",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "priorty",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "arrived_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "resolved_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "status_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "ticket_status",
+      "columns": [
+        {
+          "name": "status_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "status_name",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "columns": [
+        {
+          "name": "user_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "first_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "last_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "date_of_joining",
+          "type": "DATE"
+        }
+      ]
+    },
+    {
+      "name": "ticket_history",
+      "columns": [
+        {
+          "name": "ticket_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "current_status",
+          "type": "TEXT"
+        },
+        {
+          "name": "status_changed_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "Support_tickets",
+        "column": "status_id"
+      },
+      "to": {
+        "table": "ticket_status",
+        "column": "status_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "Support_tickets",
+        "column": "user_id"
+      },
+      "to": {
+        "table": "users",
+        "column": "user_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "ticket_history",
+        "column": "ticket_id"
+      },
+      "to": {
+        "table": "Support_tickets",
+        "column": "ticket_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}
