@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-12-08 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-12-08 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-12-08 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
