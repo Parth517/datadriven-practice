@@ -1,11 +1,15 @@
-with pre_agg as (
-select username,sum(total_amount) as total_spend from users usrs
-join transactions trans on trans.user_id=usrs.user_id
-join products prdcts on prdcts.product_id=trans.product_id
-where prdcts.rating>=4
-group by username
+SELECT
+    usrs.username,
+    SUM(trans.total_amount) AS total_spend
+FROM users usrs
+JOIN transactions trans
+    ON trans.user_id = usrs.user_id
+JOIN products prdcts
+    ON prdcts.product_id = trans.product_id
+WHERE prdcts.rating >= 4
+GROUP BY usrs.user_id, usrs.username
+HAVING SUM(trans.total_amount) > (
+    SELECT MAX(total_amount)
+    FROM transactions
 )
-
-select * from pre_agg
-where total_spend > (Select MAX(total_amount) from transactions)
-order by total_spend desc
+ORDER BY total_spend DESC;
