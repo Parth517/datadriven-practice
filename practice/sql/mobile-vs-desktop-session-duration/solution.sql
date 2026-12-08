@@ -4,7 +4,7 @@ join devices dv on us.device_id=dv.device_id
 where YEAR(session_start)=2025
 group by user_id,device_type
 )
-select user_id,device_type,
+select user_id,
 Max(
   Case when device_type='mobile' then duration 
   end 
