@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-09 |
 | [Name Recognition](./practice/spark/name-recognition) | Spark | Medium | 2026-12-09 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-12-09 |
 | [The Forbidden Ceiling](./practice/python/the-forbidden-ceiling) | Python | Easy | 2026-12-09 |
