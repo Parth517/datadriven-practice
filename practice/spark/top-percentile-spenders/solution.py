@@ -1,7 +1,6 @@
 from pyspark.sql import functions as F
 from pyspark.sql.window import Window
 
-# Step 1: Filter last 90 days and aggregate customer spending
 pre_agg = (
     transactions
     .filter(
@@ -12,20 +11,15 @@ pre_agg = (
         F.sum("total_amount").alias("total_spend")
     )
 )
-
-# Step 2: Rank customers and calculate total customer count
 rank_window = Window.orderBy(
     F.col("total_spend").desc(),
     F.col("user_id").asc()
 )
-
 agg_data = (
     pre_agg
     .withColumn("rnk", F.row_number().over(rank_window))
     .withColumn("total_customers", F.count("*").over(Window.partitionBy()))
 )
-
-# Step 3: Select top third
 result = (
     agg_data
     .filter(
@@ -34,7 +28,6 @@ result = (
     .select("user_id", "total_spend")
     .orderBy(F.col("total_spend").desc())
 )
-
 display(result)
 
 
