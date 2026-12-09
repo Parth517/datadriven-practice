@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-12-09 |
 | [Who Moved the Needle](./practice/spark/who-moved-the-needle) | Spark | Medium | 2026-12-09 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-12-09 |
 | [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-12-09 |
