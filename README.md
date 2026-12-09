@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-12-09 |
 | [The Regulars](./practice/spark/the-regulars) | Spark | Medium | 2026-12-09 |
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-12-09 |
 | [Who Moved the Needle](./practice/spark/who-moved-the-needle) | Spark | Medium | 2026-12-09 |
