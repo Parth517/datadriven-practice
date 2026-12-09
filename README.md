@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-12-09 |
 | [The Unbroken Ones](./practice/spark/the-unbroken-ones) | Spark | Medium | 2026-12-09 |
 | [The Unbroken Ones](./practice/sql/the-unbroken-ones) | SQL | Medium | 2026-12-09 |
 | [Top Percentile Spenders](./practice/spark/top-percentile-spenders) | Spark | Hard | 2026-12-09 |

@@ -1,0 +1,126 @@
+{
+  "tables": [
+    {
+      "name": "users",
+      "columns": [
+        {
+          "name": "user_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "first_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "last_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "date_of_joininig",
+          "type": "DATE"
+        }
+      ]
+    },
+    {
+      "name": "applications",
+      "columns": [
+        {
+          "name": "application_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "application_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "created_at",
+          "type": "DATE"
+        }
+      ]
+    },
+    {
+      "name": "users_applications_session",
+      "columns": [
+        {
+          "name": "session_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "application_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "session_start_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "session_end_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "status_id",
+          "type": "INT",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "session_status",
+      "columns": [
+        {
+          "name": "session_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "session_status",
+          "type": "TEXT"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "users_applications_session",
+        "column": "user_id"
+      },
+      "to": {
+        "table": "users",
+        "column": "user_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "users_applications_session",
+        "column": "application_id"
+      },
+      "to": {
+        "table": "applications",
+        "column": "application_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "users_applications_session",
+        "column": "status_id"
+      },
+      "to": {
+        "table": "session_status",
+        "column": "session_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}
