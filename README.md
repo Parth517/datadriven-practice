@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-12-10 |
 | [Session Overview](./practice/spark/session-overview) | Spark | Medium | 2026-12-09 |
 | [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-12-09 |
 | [Third Highest Spender](./practice/spark/third-highest-spender) | Spark | Medium | 2026-12-09 |
