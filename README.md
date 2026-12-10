@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-12-10 |
 | [The Accumulator](./practice/spark/the-accumulator) | Spark | Medium | 2026-12-10 |
 | [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-12-10 |
 | [Top Product Category by Transactions](./practice/spark/top-product-category-by-transactions) | Spark | Medium | 2026-12-10 |
