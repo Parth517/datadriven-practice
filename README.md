@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Product Category by Transactions](./practice/sql/top-product-category-by-transactions) | SQL | Medium | 2026-12-10 |
 | [The Odd Extractor](./practice/python/the-odd-extractor) | Python | Easy | 2026-12-10 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-12-10 |
 | [Session Overview](./practice/spark/session-overview) | Spark | Medium | 2026-12-09 |
