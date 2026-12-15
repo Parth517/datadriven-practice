@@ -12,7 +12,7 @@
 | Accepted | on the first submission |
 | Time | 5 min |
 | Hints | none |
-| Query complexity | O(n log n), the optimum is O(n) |
+| Query complexity | O(n), optimal |
 | Concepts | Counting, Inner Joins, Outer Joins, Multiple JOINs, Query Basics, Self-Join, Set Combination |
 
 The accepted solution is in [`solution.sql`](./solution.sql).
