@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-16 |
 | [Time Served](./practice/spark/time-served) | Spark | Medium | 2026-12-16 |
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-12-16 |
 | [Provider Cost Change H1](./practice/spark/provider-cost-change-h1) | Spark | Medium | 2026-12-16 |
