@@ -6,7 +6,6 @@ WITH first_purchase AS (
         ) AS rn
     FROM transactions
 )
-
 SELECT
     p.category,
     SUM(fp.total_amount) AS total_sales
