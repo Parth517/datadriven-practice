@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-12-16 |
 | [Build Success Rate by Trigger](./practice/spark/build-success-rate-by-trigger) | Spark | Easy | 2026-12-16 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-12-16 |
 | [The Notification Lifecycle](./practice/spark/the-notification-lifecycle) | Spark | Medium | 2026-12-16 |
