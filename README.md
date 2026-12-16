@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Hard | 2026-12-16 |
 | [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Hard | 2026-12-16 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-12-16 |
 | [Build Success Rate by Trigger](./practice/spark/build-success-rate-by-trigger) | Spark | Easy | 2026-12-16 |
