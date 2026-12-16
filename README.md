@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Traffic Endpoints in February](./practice/spark/high-traffic-endpoints-in-february) | Spark | Medium | 2026-12-16 |
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-12-16 |
 | [The Clean Aisle Numbers](./practice/sql/the-clean-aisle-numbers) | SQL | Medium | 2026-12-16 |
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-12-16 |
