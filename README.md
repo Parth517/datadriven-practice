@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Service Scorecard](./practice/spark/service-scorecard) | Spark | Medium | 2026-12-16 |
 | [Service Scorecard](./practice/sql/service-scorecard) | SQL | Medium | 2026-12-16 |
 | [High-Traffic Endpoints in February](./practice/spark/high-traffic-endpoints-in-february) | Spark | Medium | 2026-12-16 |
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-12-16 |
