@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Provider Cost Change H1](./practice/spark/provider-cost-change-h1) | Spark | Medium | 2026-12-16 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-12-16 |
 | [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-16 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-12-16 |
