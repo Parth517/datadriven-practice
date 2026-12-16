@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-16 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-12-16 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-12-16 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-16 |
