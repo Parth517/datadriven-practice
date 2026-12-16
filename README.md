@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Notification Lifecycle](./practice/spark/the-notification-lifecycle) | Spark | Medium | 2026-12-16 |
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-12-16 |
 | [The Transaction Breakdown](./practice/spark/the-transaction-breakdown) | Spark | Medium | 2026-12-16 |
 | [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Medium | 2026-12-16 |
