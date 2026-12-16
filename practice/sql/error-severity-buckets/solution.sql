@@ -1,15 +1,11 @@
-with pre_agg as(
-  select err_type as err_type,
-  count as cnt
-  from err_tracks
-  where count is not null
-)
-select err_type,
-case 
-  when cnt=0 then 'NONE'
-  when cnt>0 and cnt<=5 then 'LOW'
-  when cnt>5 and cnt<=20 then 'MODERATE'
-  when cnt>20and cnt<=50 then 'HIGH'
-  else 'CRITICAL'
-  end as severity_label
-from pre_agg
+SELECT
+  err_type,
+  CASE
+    WHEN count = 0 THEN 'NONE'
+    WHEN count BETWEEN 0 AND 6 THEN 'LOW'
+    WHEN count BETWEEN 5 AND 21 THEN 'MODERATE'
+    WHEN count BETWEEN 20 AND 51 THEN 'HIGH'
+    ELSE 'CRITICAL'
+  END AS severity_label  
+FROM err_tracks
+WHERE count IS NOT NULL
