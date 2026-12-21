@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Who Moved the Needle](./practice/spark/who-moved-the-needle) | Spark | Medium | 2026-12-09 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-12-09 |
 | [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-12-09 |
-| [The Unbroken Ones](./practice/spark/the-unbroken-ones) | Spark | Medium | 2026-12-09 |
+| [The Unbroken Ones](./practice/spark/the-unbroken-ones) | Spark | Easy | 2026-12-09 |
 | [The Unbroken Ones](./practice/sql/the-unbroken-ones) | SQL | Easy | 2026-12-09 |
 | [Top Percentile Spenders](./practice/spark/top-percentile-spenders) | Spark | Hard | 2026-12-09 |
 | [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-12-09 |
