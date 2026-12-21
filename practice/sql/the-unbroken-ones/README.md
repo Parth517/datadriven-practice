@@ -2,7 +2,7 @@
 
 *A playback with a hole in it tells half the story. Keep the ones that tell all of it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_unbroken_ones)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_unbroken_ones)
 
 ## How it went
 
