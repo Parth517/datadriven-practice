@@ -186,7 +186,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-11-30 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-11-30 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-11-30 |
-| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-30 |
+| [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-11-30 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-30 |
 
