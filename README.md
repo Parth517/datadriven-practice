@@ -172,7 +172,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-01 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-12-01 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-01 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-01 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-01 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-12-01 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-01 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-01 |
