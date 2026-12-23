@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-12-08 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-08 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-12-08 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-12-08 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-08 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-12-08 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-08 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-12-08 |
