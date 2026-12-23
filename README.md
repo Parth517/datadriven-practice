@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [A Cloud for All Seasons](./practice/spark/a-cloud-for-all-seasons) | Spark | Medium | 2026-12-16 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-12-16 |
 | [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-16 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-12-16 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-12-16 |
 | [Long Time No See](./practice/spark/long-time-no-see) | Spark | Hard | 2026-12-16 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-12-16 |
 | [Repeat Offenders](./practice/spark/repeat-offenders) | Spark | Hard | 2026-12-16 |
