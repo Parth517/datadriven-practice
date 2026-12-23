@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-12-16 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-16 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-12-16 |
-| [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-12-16 |
+| [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-12-16 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-16 |
 | [Time Served](./practice/spark/time-served) | Spark | Medium | 2026-12-16 |
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-12-16 |
