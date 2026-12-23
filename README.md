@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [High-Traffic Endpoints in February](./practice/spark/high-traffic-endpoints-in-february) | Spark | Medium | 2026-12-16 |
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-12-16 |
 | [The Clean Aisle Numbers](./practice/sql/the-clean-aisle-numbers) | SQL | Medium | 2026-12-16 |
-| [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-12-16 |
+| [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-12-16 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-15 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-15 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-15 |
