@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Price of Loyalty](./practice/spark/the-price-of-loyalty) | Spark | Hard | 2026-12-09 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-09 |
 | [Metric Value Pairs Over Threshold](./practice/spark/metric-value-pairs-over-threshold) | Spark | Medium | 2026-12-09 |
-| [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-12-09 |
+| [We'll Be in Touch](./practice/sql/we-ll-be-in-touch) | SQL | Medium | 2026-12-09 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-12-09 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-09 |
 | [Name Recognition](./practice/spark/name-recognition) | Spark | Medium | 2026-12-09 |
