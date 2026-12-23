@@ -130,7 +130,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Commit Royalty](./practice/sql/commit-royalty) | SQL | Hard | 2026-12-04 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-12-04 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-03 |
-| [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-12-03 |
+| [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-12-03 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-12-03 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-03 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-03 |
