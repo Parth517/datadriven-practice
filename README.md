@@ -156,7 +156,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-12-01 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-01 |
-| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-12-01 |
+| [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-12-01 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-01 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-12-01 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-01 |
