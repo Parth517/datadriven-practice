@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-15 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-15 |
 | [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
-| [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
 | [Where in the World Are Our Customers?](./practice/spark/where-in-the-world-are-our-customers) | Spark | Medium | 2026-12-15 |
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-12-15 |
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-15 |
