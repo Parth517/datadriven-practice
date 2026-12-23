@@ -178,7 +178,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-01 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-12-01 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-11-30 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-30 |
+| [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-30 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-30 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-11-30 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-30 |
