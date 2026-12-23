@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-12-15 |
 | [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Hard | 2026-12-15 |
 | [Rating Tiers](./practice/spark/rating-tiers) | Spark | Medium | 2026-12-15 |
-| [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-12-15 |
+| [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-12-15 |
 | [The Performance Review](./practice/spark/the-performance-review) | Spark | Easy | 2026-12-11 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-12-11 |
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-12-10 |
