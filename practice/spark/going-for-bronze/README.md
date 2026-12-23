@@ -1,8 +1,8 @@
-# Third Highest Spender
+# Going for Bronze
 
-*Bronze medal in spending.*
+*The biggest spender gets nothing*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/third_highest_spender)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/going_for_bronze)
 
 ## How it went
 
