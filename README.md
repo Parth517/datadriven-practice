@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Freshest Record](./practice/spark/the-freshest-record) | Spark | Medium | 2026-12-16 |
+| [Heard You the First Time](./practice/spark/heard-you-the-first-time) | Spark | Medium | 2026-12-16 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-12-16 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-16 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-12-16 |
