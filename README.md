@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Top Active Senders per Channel](./practice/sql/top-active-senders-per-channel) | SQL | Medium | 2026-12-06 |
 | [Higher Than Supervisor](./practice/sql/higher-than-supervisor) | SQL | Medium | 2026-12-06 |
 | [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-12-06 |
-| [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-12-06 |
+| [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-12-06 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-06 |
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-12-06 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-06 |
