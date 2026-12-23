@@ -166,7 +166,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-01 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-01 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-01 |
-| [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-12-01 |
+| [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-12-01 |
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-12-01 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-12-01 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-01 |
