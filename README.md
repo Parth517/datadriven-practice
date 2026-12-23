@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Rating Tiers](./practice/spark/rating-tiers) | Spark | Medium | 2026-12-15 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-12-15 |
 | [Batch Job Performance Tiers](./practice/spark/batch-job-performance-tiers) | Spark | Easy | 2026-12-11 |
-| [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-12-11 |
+| [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-12-11 |
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-12-10 |
 | [The Accumulator](./practice/spark/the-accumulator) | Spark | Medium | 2026-12-10 |
 | [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-12-10 |
