@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-08 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-12-08 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
-| [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-07 |
+| [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-07 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-07 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-12-07 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-07 |
