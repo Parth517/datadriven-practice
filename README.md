@@ -167,7 +167,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-01 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-01 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-12-01 |
-| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-12-01 |
+| [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-12-01 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-12-01 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-01 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-12-01 |
