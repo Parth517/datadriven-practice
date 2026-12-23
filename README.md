@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-12-10 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-12-10 |
 | [Session Overview](./practice/spark/session-overview) | Spark | Medium | 2026-12-09 |
-| [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-12-09 |
+| [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-12-09 |
 | [Going for Bronze](./practice/spark/going-for-bronze) | Spark | Medium | 2026-12-09 |
 | [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-12-09 |
 | [The Regulars](./practice/spark/the-regulars) | Spark | Medium | 2026-12-09 |
