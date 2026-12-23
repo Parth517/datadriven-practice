@@ -153,7 +153,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-12-02 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-12-02 |
 | [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-12-01 |
-| [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-01 |
+| [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-12-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-12-01 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-01 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-12-01 |
