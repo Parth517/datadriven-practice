@@ -147,7 +147,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-12-02 |
 | [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Medium | 2026-12-02 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-12-02 |
-| [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-02 |
+| [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-02 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-02 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-02 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-12-02 |
