@@ -161,7 +161,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-12-01 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-01 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-12-01 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-01 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-01 |
 | [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Hard | 2026-12-01 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-01 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-01 |
