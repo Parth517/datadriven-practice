@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-07 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-07 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-07 |
-| [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-12-07 |
+| [Gone by February](./practice/sql/gone-by-february) | SQL | Medium | 2026-12-07 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-12-07 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-12-07 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-12-07 |
