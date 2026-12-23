@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Top Product Category by Transactions](./practice/sql/top-product-category-by-transactions) | SQL | Medium | 2026-12-10 |
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-12-10 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-12-10 |
-| [Session Overview](./practice/spark/session-overview) | Spark | Medium | 2026-12-09 |
+| [The Longest Stay](./practice/spark/the-longest-stay) | Spark | Medium | 2026-12-09 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-12-09 |
 | [Going for Bronze](./practice/spark/going-for-bronze) | Spark | Medium | 2026-12-09 |
 | [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-12-09 |
