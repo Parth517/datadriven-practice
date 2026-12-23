@@ -79,7 +79,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Forbidden Ceiling](./practice/python/the-forbidden-ceiling) | Python | Easy | 2026-12-09 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-09 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
-| [Mobile vs Desktop Session Duration](./practice/sql/mobile-vs-desktop-session-duration) | SQL | Hard | 2026-12-08 |
+| [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-12-08 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-12-08 |
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-12-08 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-08 |
