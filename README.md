@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-12-08 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-12-08 |
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-12-08 |
-| [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-08 |
+| [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-12-08 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-12-08 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-08 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-12-08 |
