@@ -99,7 +99,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-12-07 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-12-07 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-12-07 |
-| [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-12-06 |
+| [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-12-06 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-12-06 |
 | [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-12-06 |
 | [Revoked Tokens by Scope](./practice/sql/revoked-tokens-by-scope) | SQL | Medium | 2026-12-06 |
