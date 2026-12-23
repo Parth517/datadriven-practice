@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-12-16 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-15 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-12-15 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-12-15 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-15 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-15 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-15 |
 | [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
