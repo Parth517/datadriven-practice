@@ -149,7 +149,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-12-02 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-02 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-02 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-12-02 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-02 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-12-02 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-12-02 |
 | [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-12-01 |
