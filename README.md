@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Notification Lifecycle](./practice/spark/the-notification-lifecycle) | Spark | Medium | 2026-12-16 |
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-12-16 |
 | [The Transaction Breakdown](./practice/spark/the-transaction-breakdown) | Spark | Medium | 2026-12-16 |
-| [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Medium | 2026-12-16 |
+| [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-12-16 |
 | [Service Scorecard](./practice/spark/service-scorecard) | Spark | Medium | 2026-12-16 |
 | [Service Scorecard](./practice/sql/service-scorecard) | SQL | Medium | 2026-12-16 |
 | [High-Traffic Endpoints in February](./practice/spark/high-traffic-endpoints-in-february) | Spark | Medium | 2026-12-16 |
