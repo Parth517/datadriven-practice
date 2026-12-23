@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
 | [Where in the World Are Our Customers?](./practice/spark/where-in-the-world-are-our-customers) | Spark | Medium | 2026-12-15 |
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-12-15 |
-| [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Hard | 2026-12-15 |
+| [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-15 |
 | [Pecking Order on the Shelf](./practice/spark/pecking-order-on-the-shelf) | Spark | Medium | 2026-12-15 |
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-12-15 |
 | [The Performance Review](./practice/spark/the-performance-review) | Spark | Easy | 2026-12-11 |
