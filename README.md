@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-12-16 |
 | [Repeat Offenders](./practice/spark/repeat-offenders) | Spark | Hard | 2026-12-16 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-12-16 |
-| [Build Success Rate by Trigger](./practice/spark/build-success-rate-by-trigger) | Spark | Easy | 2026-12-16 |
+| [What Started the Build](./practice/spark/what-started-the-build) | Spark | Easy | 2026-12-16 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-12-16 |
 | [The Notification Lifecycle](./practice/spark/the-notification-lifecycle) | Spark | Medium | 2026-12-16 |
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-12-16 |
