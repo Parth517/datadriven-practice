@@ -92,7 +92,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-12-07 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-12-07 |
-| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-07 |
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-07 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-07 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-07 |
 | [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-12-07 |
