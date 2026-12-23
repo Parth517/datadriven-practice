@@ -98,7 +98,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-12-07 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-12-07 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-12-07 |
-| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-12-07 |
+| [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-12-07 |
 | [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-12-06 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-12-06 |
 | [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-12-06 |
