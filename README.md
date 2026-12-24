@@ -96,7 +96,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-07 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-07 |
 | [Gone by February](./practice/sql/gone-by-february) | SQL | Medium | 2026-12-07 |
-| [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-12-07 |
+| [Known Only by Number](./practice/sql/known-only-by-number) | SQL | Medium | 2026-12-07 |
 | [Crowd Favorites](./practice/sql/crowd-favorites) | SQL | Medium | 2026-12-07 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-12-07 |
 | [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-12-06 |
