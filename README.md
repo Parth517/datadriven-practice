@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Loud Under Load](./practice/spark/loud-under-load) | Spark | Medium | 2026-12-16 |
 | [Loud Under Load](./practice/sql/loud-under-load) | SQL | Medium | 2026-12-16 |
 | [High-Traffic Endpoints in February](./practice/spark/high-traffic-endpoints-in-february) | Spark | Medium | 2026-12-16 |
-| [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-12-16 |
+| [Ringing Off the Hook](./practice/sql/ringing-off-the-hook) | SQL | Medium | 2026-12-16 |
 | [Love at First Sale](./practice/sql/love-at-first-sale) | SQL | Medium | 2026-12-16 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-12-16 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-15 |
