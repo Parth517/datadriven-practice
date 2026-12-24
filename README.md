@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [What Started the Build](./practice/spark/what-started-the-build) | Spark | Easy | 2026-12-16 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-12-16 |
 | [The Notification Lifecycle](./practice/spark/the-notification-lifecycle) | Spark | Medium | 2026-12-16 |
-| [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-12-16 |
+| [Swiped Away](./practice/sql/swiped-away) | SQL | Medium | 2026-12-16 |
 | [Past Its Prime](./practice/spark/past-its-prime) | Spark | Medium | 2026-12-16 |
 | [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-12-16 |
 | [Loud Under Load](./practice/spark/loud-under-load) | Spark | Medium | 2026-12-16 |
