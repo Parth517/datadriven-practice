@@ -1,8 +1,8 @@
-# The Notification Lifecycle
+# Swiped Away
 
-*Sent, opened, ignored. What happened after the alert went out?*
+*Apps remember who left them hanging*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_notification_lifecycle)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/swiped_away)
 
 ## How it went
 
