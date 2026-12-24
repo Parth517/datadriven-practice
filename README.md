@@ -116,7 +116,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-12-06 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-06 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-06 |
-| [User Spend Audit](./practice/sql/user-spend-audit) | SQL | Medium | 2026-12-06 |
+| [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-12-06 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-12-06 |
 | [The Other You](./practice/sql/the-other-you) | SQL | Hard | 2026-12-05 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-12-05 |
