@@ -137,7 +137,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-03 |
 | [Before the Alarm](./practice/sql/before-the-alarm) | SQL | Hard | 2026-12-03 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-12-03 |
-| [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-12-03 |
+| [The Searching Kind](./practice/sql/the-searching-kind) | SQL | Medium | 2026-12-03 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-03 |
 | [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-12-03 |
 | [Old Flames of Spring](./practice/sql/old-flames-of-spring) | SQL | Medium | 2026-12-03 |
