@@ -142,7 +142,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-12-03 |
 | [Old Flames of Spring](./practice/sql/old-flames-of-spring) | SQL | Medium | 2026-12-03 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-12-03 |
-| [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-12-03 |
+| [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-12-03 |
 | [High Engagement Pages](./practice/sql/high-engagement-pages) | SQL | Medium | 2026-12-03 |
 | [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-12-02 |
 | [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-12-02 |
