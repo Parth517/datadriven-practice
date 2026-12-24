@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-09 |
 | [Name Recognition](./practice/spark/name-recognition) | Spark | Medium | 2026-12-09 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-12-09 |
-| [The Forbidden Ceiling](./practice/python/the-forbidden-ceiling) | Python | Easy | 2026-12-09 |
+| [A Break in the Cold](./practice/python/a-break-in-the-cold) | Python | Easy | 2026-12-09 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-09 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-12-08 |
