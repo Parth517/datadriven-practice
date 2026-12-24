@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-12-07 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-12-07 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-07 |
-| [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-12-07 |
+| [Razor Thin Margins](./practice/sql/razor-thin-margins) | SQL | Easy | 2026-12-07 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-07 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-07 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-07 |
