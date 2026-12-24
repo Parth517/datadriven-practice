@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-12-03 |
 | [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-12-03 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-03 |
-| [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-12-03 |
+| [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-12-03 |
 | [Old Flames of Spring](./practice/sql/old-flames-of-spring) | SQL | Medium | 2026-12-03 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-12-03 |
 | [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-12-03 |
