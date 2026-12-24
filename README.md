@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-12-15 |
 | [The Performance Review](./practice/spark/the-performance-review) | Spark | Easy | 2026-12-11 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-12-11 |
-| [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-12-10 |
+| [In No Particular Hurry](./practice/sql/in-no-particular-hurry) | SQL | Medium | 2026-12-10 |
 | [Gathering Clouds](./practice/spark/gathering-clouds) | Spark | Medium | 2026-12-10 |
 | [Gathering Clouds](./practice/sql/gathering-clouds) | SQL | Medium | 2026-12-10 |
 | [Three Crowns](./practice/spark/three-crowns) | Spark | Medium | 2026-12-10 |
