@@ -113,7 +113,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-12-06 |
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-12-06 |
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-12-06 |
-| [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-12-06 |
+| [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-12-06 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-06 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-06 |
 | [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-12-06 |
