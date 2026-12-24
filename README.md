@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-03 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-03 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-03 |
-| [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-12-03 |
+| [Before the Alarm](./practice/sql/before-the-alarm) | SQL | Hard | 2026-12-03 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-12-03 |
 | [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-12-03 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-03 |
