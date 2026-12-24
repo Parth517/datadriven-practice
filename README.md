@@ -160,7 +160,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-12-01 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-12-01 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-01 |
-| [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-12-01 |
+| [Everyone's a Critic](./practice/sql/everyone-s-a-critic) | SQL | Medium | 2026-12-01 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-01 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-01 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-01 |
