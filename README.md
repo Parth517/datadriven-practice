@@ -102,7 +102,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-12-06 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-12-06 |
 | [The Unfinished Build](./practice/sql/the-unfinished-build) | SQL | Medium | 2026-12-06 |
-| [Revoked Tokens by Scope](./practice/sql/revoked-tokens-by-scope) | SQL | Medium | 2026-12-06 |
+| [Dead Keys Walking](./practice/sql/dead-keys-walking) | SQL | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Heavy Clouds](./practice/sql/heavy-clouds) | SQL | Medium | 2026-12-06 |
 | [Best Seats in the Store](./practice/sql/best-seats-in-the-store) | SQL | Medium | 2026-12-06 |
