@@ -132,7 +132,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-03 |
 | [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-12-03 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-12-03 |
-| [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-03 |
+| [Worth Another Year](./practice/sql/worth-another-year) | SQL | Medium | 2026-12-03 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-03 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-03 |
 | [Before the Alarm](./practice/sql/before-the-alarm) | SQL | Hard | 2026-12-03 |
