@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [The Performance Review](./practice/spark/the-performance-review) | Spark | Easy | 2026-12-11 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-12-11 |
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-12-10 |
-| [The Accumulator](./practice/spark/the-accumulator) | Spark | Medium | 2026-12-10 |
+| [Gathering Clouds](./practice/spark/gathering-clouds) | Spark | Medium | 2026-12-10 |
 | [Gathering Clouds](./practice/sql/gathering-clouds) | SQL | Medium | 2026-12-10 |
 | [Top Product Category by Transactions](./practice/spark/top-product-category-by-transactions) | Spark | Medium | 2026-12-10 |
 | [Top Product Category by Transactions](./practice/sql/top-product-category-by-transactions) | SQL | Medium | 2026-12-10 |

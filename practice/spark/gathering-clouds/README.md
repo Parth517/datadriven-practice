@@ -1,8 +1,8 @@
-# The Accumulator
+# Gathering Clouds
 
-*A total that builds row by row. Structure the query to match.*
+*This cloud bill started out small*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_accumulator)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/gathering_clouds)
 
 ## How it went
 
