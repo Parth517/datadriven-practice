@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-15 |
 | [The Splurge](./practice/spark/the-splurge) | Spark | Easy | 2026-12-15 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
-| [Where in the World Are Our Customers?](./practice/spark/where-in-the-world-are-our-customers) | Spark | Medium | 2026-12-15 |
+| [Home Crowd](./practice/spark/home-crowd) | Spark | Medium | 2026-12-15 |
 | [Home Crowd](./practice/sql/home-crowd) | SQL | Medium | 2026-12-15 |
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-15 |
 | [Pecking Order on the Shelf](./practice/spark/pecking-order-on-the-shelf) | Spark | Medium | 2026-12-15 |
