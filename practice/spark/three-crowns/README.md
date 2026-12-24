@@ -1,8 +1,8 @@
-# Top Product Category by Transactions
+# Three Crowns
 
-*Organic purchases, no marketing nudge. Which category wins?*
+*Our impulse buys chose the kings*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/top_product_category_by_transactions)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/three_crowns)
 
 ## How it went
 
