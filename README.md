@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-12-08 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-12-08 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-08 |
-| [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-12-08 |
+| [The Price of Good Taste](./practice/sql/the-price-of-good-taste) | SQL | Medium | 2026-12-08 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-08 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-12-08 |
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-12-07 |
