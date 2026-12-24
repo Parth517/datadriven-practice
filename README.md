@@ -118,7 +118,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-06 |
 | [User Spend Audit](./practice/sql/user-spend-audit) | SQL | Medium | 2026-12-06 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-12-06 |
-| [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-12-05 |
+| [The Other You](./practice/sql/the-other-you) | SQL | Hard | 2026-12-05 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-12-05 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-12-05 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-12-04 |
