@@ -1,6 +1,6 @@
 # Commit Royalty
 
-*In a sea of commits, only a few wear the crown.*
+*The same repo keeps getting crowned*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/commit_royalty)
 
