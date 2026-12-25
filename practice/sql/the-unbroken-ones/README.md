@@ -1,6 +1,6 @@
 # The Unbroken Ones
 
-*A playback with a hole in it tells half the story. Keep the ones that tell all of it.*
+*Your recommendations come from complete strangers*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_unbroken_ones)
 
