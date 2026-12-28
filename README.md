@@ -145,7 +145,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wise_mole_1601), committed
 | [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-12-03 |
 | [Lost Between Pages](./practice/sql/lost-between-pages) | SQL | Medium | 2026-12-03 |
 | [The Weekend Shift](./practice/sql/the-weekend-shift) | SQL | Medium | 2026-12-02 |
-| [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-12-02 |
+| [The All Clear](./practice/sql/the-all-clear) | SQL | Easy | 2026-12-02 |
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-12-02 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-02 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-12-02 |
